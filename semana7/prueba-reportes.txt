@@ -1,0 +1,1 @@
+Cuando se consulta la ruta GET /reportes se muestran los reportes registrados en el sistema. Al inicio aparece un arreglo vacío [] porque todavía no hay reportes guardados.
